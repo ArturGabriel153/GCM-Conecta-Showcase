@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GCM Conecta, vitrine</title>
+<meta name="description" content="O mensageiro da empresa, dentro da empresa.">
+<meta name="theme-color" content="#1C1712">
+<meta property="og:title" content="GCM Conecta">
+<meta property="og:description" content="O mensageiro da empresa, dentro da empresa.">
+<meta property="og:image" content="https://arturgabriel153.github.io/GCM-Conecta-Showcase/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="--cor:#7C9BFF">
+<header class="topo"><a href="https://portifolio-pessoal-puce-chi.vercel.app">Artur Gabriel</a><a href="https://github.com/ArturGabriel153/GCM-Conecta-Showcase">GitHub</a></header>
+<main>
+<section class="abre">
+<p class="sit"><i></i>Em uso, com mais de 40 máquinas conectadas</p>
+<h1>GCM Conecta</h1>
+<p class="frase">O mensageiro da empresa, dentro da empresa.</p>
+<p class="bts"><a class="bt cheio" href="#telas">Ver as telas</a><a class="bt" href="https://portifolio-pessoal-puce-chi.vercel.app">Portfólio</a></p>
+<img class="capa" src="imagens/01.jpg" width="1600" height="1143" alt="GCM Conecta: Capa">
+</section>
+<section class="dois"><div><h2>O problema</h2><p>A conversa de trabalho acontecia no celular pessoal ou numa ferramenta paga e pesada. Arquivo se perdia, gente que saía da empresa continuava no grupo e nada ficava com a empresa.</p></div><div><h2>A solução</h2><p>Um mensageiro próprio com conversas, grupos, departamentos e diretório de pessoas. Instala como aplicativo, avisa com o navegador fechado e guarda tudo no servidor da empresa.</p></div></section>
+<dl class="nums"><div><dd>119</dd><dt>testes de regra</dt></div><div><dd>5 → 1</dd><dt>processos no servidor</dt></div><div><dd>40+</dd><dt>máquinas conectadas</dt></div></dl>
+<section><h2>O que ele faz</h2><div class="rec"><div><h3>Conversas e grupos</h3><p>Mensagens diretas, grupos e departamentos com menções.</p></div><div><h3>Reações, respostas e mensagens fixadas</h3><p>Aquilo que faz a pessoa largar o aplicativo antigo.</p></div><div><h3>Busca sem acento</h3><p>Procurar &quot;reuniao&quot; encontra &quot;reunião&quot;.</p></div><div><h3>Aplicativo instalável</h3><p>PWA com notificação Web Push no computador e no celular.</p></div><div><h3>Acesso com regra</h3><p>Uso fora da empresa controlado por rede e por horário.</p></div><div><h3>Tema claro e escuro</h3><p>Cada pessoa escolhe o seu.</p></div></div></section>
+<section><h2>O caminho</h2><ol class="fluxo"><li>Pessoa entra</li><li>Abre a conversa</li><li>Banco confere a permissão</li><li>Mensagem entregue</li><li>Aviso no aparelho</li></ol></section>
+<section id="telas"><h2>Telas</h2><p class="nota">Telas do próprio sistema, com dados fictícios. Clique para ampliar.</p><div class="gal"><figure class=""><a href="imagens/02.jpg" data-i="0"><img src="imagens/02.jpg" width="1600" height="1417" alt="Grupos, conversas diretas e departamentos" loading="lazy"></a><figcaption>Grupos, conversas diretas e departamentos</figcaption></figure><figure class=""><a href="imagens/03.jpg" data-i="1"><img src="imagens/03.jpg" width="1600" height="1371" alt="Recursos do dia a dia" loading="lazy"></a><figcaption>Recursos do dia a dia</figcaption></figure><figure class=""><a href="imagens/04.jpg" data-i="2"><img src="imagens/04.jpg" width="1600" height="1246" alt="Diretório de pessoas" loading="lazy"></a><figcaption>Diretório de pessoas</figcaption></figure><figure class=""><a href="imagens/05.jpg" data-i="3"><img src="imagens/05.jpg" width="1600" height="1349" alt="Instalado no celular" loading="lazy"></a><figcaption>Instalado no celular</figcaption></figure><figure class=""><a href="imagens/06.jpg" data-i="4"><img src="imagens/06.jpg" width="1600" height="1326" alt="Tema claro" loading="lazy"></a><figcaption>Tema claro</figcaption></figure></div></section>
+<section><h2>Decisões de projeto</h2><div class="dec"><div><h3>Quem isola é o banco</h3><p>A segurança por linha do PostgreSQL decide o que cada pessoa lê. Um erro no código da tela não abre a conversa de outra pessoa.</p></div><div><h3>De cinco processos para um</h3><p>A fila, o servidor de tempo real, o cache e o banco dedicado saíram do desenho. Menos peças para manter no ar, com o mesmo resultado para quem conversa.</p></div><div><h3>Testes na regra, não na aparência</h3><p>As verificações automáticas insistem em quem pode ler, escrever e administrar.</p></div></div></section>
+<section><h2>Tecnologias</h2><ul class="stack"><li>Next.js 15</li><li>Prisma</li><li>PostgreSQL RLS</li><li>Web Push</li><li>PWA</li><li>Docker</li></ul></section>
+</main>
+<footer><p>O código do sistema é privado. Esta página mostra o trabalho sem expor dados de ninguém.</p><p>Projeto e desenvolvimento: <a href="https://portifolio-pessoal-puce-chi.vercel.app">Artur Gabriel</a></p></footer>
+<dialog id="zoom"><button type="button" aria-label="Fechar">Fechar</button><img alt=""></dialog>
+<script src="main.js"></script>
+</body>
+</html>
